@@ -25,4 +25,7 @@ Also nothing had any permission to run on this website, so we had to go over to 
 <img width="246" height="97" alt="Screenshot 2026-10-05 102610" src="https://github.com/user-attachments/assets/c41a46d2-99d0-4a12-b3c9-fd3195ce567f" />
 <img width="1672" height="772" alt="Screenshot 2026-10-05 103227" src="https://github.com/user-attachments/assets/05d88874-17e0-4965-82af-b9f2fbe715f7" />
 From there we just needed to upload the files! Santos and Ryan made a couple of mistakes, which were recorded and uploaded to YouTube (we have a proper disclaimer in the video telling the viewer the exact timestamp to skip to for the actual solution and deployment. We felt it necessary to show the entire process, including the mistakes. However we are not including them here). We went into WebStorm and created a production ready index.html file and assets using "npm run build" and uploaded those files onto the S3 objects tab. 
+<img width="742" height="323" alt="Screenshot 2026-10-05 105334" src="https://github.com/user-attachments/assets/8ebd9d8d-aaa8-4405-9215-758c91c496b1" />
 <img width="1652" height="752" alt="Screenshot 2026-10-05 103244" src="https://github.com/user-attachments/assets/d0010784-ff8c-4fa1-9b55-4f647ff8027e" />
+<img width="2467" height="1015" alt="Screenshot 2026-10-05 210738" src="https://github.com/user-attachments/assets/3e6e0986-001c-49a2-a8aa-2bd7e337d282" />
+<img width="2316" height="887" alt="Screenshot 2026-10-05 210749" src="https://github.com/user-attachments/assets/5c8f522c-cf85-404e-a032-4aaa5082a8fd" />
