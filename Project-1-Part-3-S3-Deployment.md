@@ -33,3 +33,8 @@ From there we just needed to upload the files! Santos and Ryan made a couple of 
 ## Screenshot of the Website running. 
 <img width="2388" height="1265" alt="Screenshot 2026-10-05 210907" src="https://github.com/user-attachments/assets/46d96754-3186-4d86-a2bb-bfa025cb43ae" />
 Here is the running website! Everything works as intended! We were very excited for this part. 
+## Amazon Billing and Cost Management Pricing Calculator
+For the final part of part 3 we went ahead and tried to figure out how much money it would cost to run this website continuously from the AWS S3 bucket. We set the expected usage estimates as low as we could and decided on at least 66 requests, with roughly 1 GB used per month. This would cost us roughly $0.03 per month with continuous non-stop hours of hosting.
+<img width="2178" height="1134" alt="Screenshot 2026-10-05 084625" src="https://github.com/user-attachments/assets/12d5caf6-324a-4b17-8166-68675357068e" />
+<img width="195" height="113" alt="Screenshot 2026-10-05 105300" src="https://github.com/user-attachments/assets/9704a564-bee9-43b4-a531-d7ea1c52e850" />
+<img width="2067" height="758" alt="Screenshot 2026-10-05 211524" src="https://github.com/user-attachments/assets/8442551a-7695-41fc-bcde-1e02100cba89" />
