@@ -2,6 +2,8 @@
  This is a short series of text and screenshots documenting the process of deploying our site to AWS S3! If you want to see the YouTube video instead you are more than welcome to! The screenshots came from us recording our process live. 
 ## YouTube link:
 [Link](https://www.youtube.com/watch?v=vfbo0SOImT4&t=24s)
+## Website link:
+[Pinboard Studio](http://pinboardstudio.s3-website-us-east-1.amazonaws.com)
 ## The beginning. AWS S3 Bucket. 
 <img width="1880" height="901" alt="Screenshot 2026-10-05 101922" src="https://github.com/user-attachments/assets/8a8e5ae2-db56-469b-a24f-913a63e9b999" />
  We first need to go to the AWS S3 page after logging into AWS, and we created the S3 bucket. 
@@ -17,3 +19,10 @@ We first had to enable Static website hosting, and then specify that we are usin
 <img width="1718" height="259" alt="Screenshot 2026-10-05 102341" src="https://github.com/user-attachments/assets/b66ea7b7-8fd1-4caf-951b-1ebe34d274d7" />
 <img width="1621" height="728" alt="Screenshot 2026-10-05 102524" src="https://github.com/user-attachments/assets/a98e1238-d485-4684-8235-cb59983d76c6" />
 <img width="1660" height="394" alt="Screenshot 2026-10-05 102550" src="https://github.com/user-attachments/assets/984c2b58-ad94-4f44-8b49-93d6ae635951" />
+From there we now had a website link! It didn't work at this stage. Which was to be expected! We had no files uploaded yet so there was nothing to show!
+<img width="1068" height="335" alt="Screenshot 2026-10-05 102557" src="https://github.com/user-attachments/assets/468bc334-27d9-4018-b789-83692eeeb42e" />
+Also nothing had any permission to run on this website, so we had to go over to the permissions tab and add a rule allowing access to the objects on the website for users. This allows the code to be accessed and interacted with, thus letting the website link to actually load later on in the process, and allowing the use of the different parts of our website. 
+<img width="246" height="97" alt="Screenshot 2026-10-05 102610" src="https://github.com/user-attachments/assets/c41a46d2-99d0-4a12-b3c9-fd3195ce567f" />
+<img width="1672" height="772" alt="Screenshot 2026-10-05 103227" src="https://github.com/user-attachments/assets/05d88874-17e0-4965-82af-b9f2fbe715f7" />
+From there we just needed to upload the files! Santos and Ryan made a couple of mistakes, which were recorded and uploaded to YouTube (we have a proper disclaimer in the video telling the viewer the exact timestamp to skip to for the actual solution and deployment. We felt it necessary to show the entire process, including the mistakes. However we are not including them here). We went into WebStorm and created a production ready index.html file and assets using "npm run build" and uploaded those files onto the S3 objects tab. 
+<img width="1652" height="752" alt="Screenshot 2026-10-05 103244" src="https://github.com/user-attachments/assets/d0010784-ff8c-4fa1-9b55-4f647ff8027e" />
