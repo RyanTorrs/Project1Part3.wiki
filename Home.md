@@ -10,3 +10,7 @@
 <img width="1876" height="648" alt="Screenshot 2026-10-05 102229" src="https://github.com/user-attachments/assets/d2183c8b-755e-4228-998a-078e0472997b" />
  We also set it to have the default encryption. Then we simply created the bucket!
 <img width="1879" height="707" alt="Screenshot 2026-10-05 102247" src="https://github.com/user-attachments/assets/f02b5a7b-c2f9-4c10-a9b6-5b8538a9a6a2" />
+<img width="1889" height="674" alt="Screenshot 2026-10-05 102313" src="https://github.com/user-attachments/assets/7a60c62b-1dc1-4b63-92da-6af02fb599de" />
+
+## Setting up the properties
+
