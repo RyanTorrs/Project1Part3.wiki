@@ -30,3 +30,6 @@ From there we just needed to upload the files! Santos and Ryan made a couple of 
 <img width="1652" height="752" alt="Screenshot 2026-10-05 103244" src="https://github.com/user-attachments/assets/d0010784-ff8c-4fa1-9b55-4f647ff8027e" />
 <img width="2467" height="1015" alt="Screenshot 2026-10-05 210738" src="https://github.com/user-attachments/assets/3e6e0986-001c-49a2-a8aa-2bd7e337d282" />
 <img width="2316" height="887" alt="Screenshot 2026-10-05 210749" src="https://github.com/user-attachments/assets/5c8f522c-cf85-404e-a032-4aaa5082a8fd" />
+## Screenshot of the Website running. 
+<img width="2388" height="1265" alt="Screenshot 2026-10-05 210907" src="https://github.com/user-attachments/assets/46d96754-3186-4d86-a2bb-bfa025cb43ae" />
+Here is the running website! Everything works as intended! We were very excited for this part. 
