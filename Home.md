@@ -5,3 +5,5 @@
 ## The beginning. AWS S3 Bucket. 
 <img width="1880" height="901" alt="Screenshot 2026-10-05 101922" src="https://github.com/user-attachments/assets/fc0bc87a-ef98-4611-90de-4fce81768c88" />
 We first need to go to the AWS S3 page after logging into AWS, and we created the S3 bucket. 
+<img width="1876" height="648" alt="Screenshot 2026-10-05 102229" src="https://github.com/user-attachments/assets/f9b58813-081b-4656-832f-847cc850b568" />
+We need set this up with the very basic configurations for every option, most of which were already filled since they were the basic settings. We set the bucket name to "**pinboardstudio**" our website's brand name. 
