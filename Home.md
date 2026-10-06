@@ -13,4 +13,7 @@
 <img width="1889" height="674" alt="Screenshot 2026-10-05 102313" src="https://github.com/user-attachments/assets/7a60c62b-1dc1-4b63-92da-6af02fb599de" />
 
 ## Setting up the properties
-
+We first had to enable Static website hosting, and then specify that we are using index.html. 
+<img width="1718" height="259" alt="Screenshot 2026-10-05 102341" src="https://github.com/user-attachments/assets/b66ea7b7-8fd1-4caf-951b-1ebe34d274d7" />
+<img width="1621" height="728" alt="Screenshot 2026-10-05 102524" src="https://github.com/user-attachments/assets/a98e1238-d485-4684-8235-cb59983d76c6" />
+<img width="1660" height="394" alt="Screenshot 2026-10-05 102550" src="https://github.com/user-attachments/assets/984c2b58-ad94-4f44-8b49-93d6ae635951" />
